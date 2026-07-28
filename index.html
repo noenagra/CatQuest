@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CatQuest - Gremios Felinos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=MedievalSharp&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="title">⚜️ CatQuest ⚜️</h1>
+      <p class="subtitle">— Forja tu gremio de héroes felinos —</p>
+      <button class="music-btn" id="musicBtn" title="Activar/desactivar música">🔇 Música</button>
+    </header>
+
+    <main>
+      <div class="card-wrapper" id="cardWrapper">
+        <div class="card" id="card">
+          <div class="card-inner" id="cardInner">
+            <div class="card-image-container">
+              <img id="catImage" class="cat-image" src="" alt="Gato héroe">
+              <div class="card-level" id="levelBadge">Nv. 1</div>
+              <div class="card-rarity-badge" id="rarityBadge">Común</div>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name" id="heroName">Cargando...</h2>
+              <p class="card-class" id="heroClass">Clase: ???</p>
+              <p class="card-rarity" id="heroRarity">✦ Común ✦</p>
+
+              <div class="stats-section">
+                <h3 class="section-title">📜 Estadísticas</h3>
+                <div class="stat-bar" id="statHp">
+                  <span class="stat-icon">❤️</span>
+                  <span class="stat-label">Vida</span>
+                  <div class="stat-track"><div class="stat-fill"></div></div>
+                  <span class="stat-value">0</span>
+                </div>
+                <div class="stat-bar" id="statAtk">
+                  <span class="stat-icon">⚔️</span>
+                  <span class="stat-label">Ataque</span>
+                  <div class="stat-track"><div class="stat-fill"></div></div>
+                  <span class="stat-value">0</span>
+                </div>
+                <div class="stat-bar" id="statDef">
+                  <span class="stat-icon">🛡️</span>
+                  <span class="stat-label">Defensa</span>
+                  <div class="stat-track"><div class="stat-fill"></div></div>
+                  <span class="stat-value">0</span>
+                </div>
+                <div class="stat-bar" id="statMag">
+                  <span class="stat-icon">🔮</span>
+                  <span class="stat-label">Magia</span>
+                  <div class="stat-track"><div class="stat-fill"></div></div>
+                  <span class="stat-value">0</span>
+                </div>
+                <div class="stat-bar" id="statSpd">
+                  <span class="stat-icon">💨</span>
+                  <span class="stat-label">Velocidad</span>
+                  <div class="stat-track"><div class="stat-fill"></div></div>
+                  <span class="stat-value">0</span>
+                </div>
+              </div>
+
+              <div class="ability-section">
+                <h3 class="section-title">⚡ Habilidad Especial</h3>
+                <p class="ability-name" id="abilityName">???</p>
+              </div>
+
+              <div class="description-section">
+                <p class="hero-description" id="heroDesc">Cargando...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="btn-group">
+        <button class="generate-btn" id="generateBtn">🎲 Generar héroe</button>
+        <button class="guild-add-btn" id="addToGuildBtn">⚔️ Reclutar</button>
+      </div>
+
+      <section class="guild-section" id="guildSection">
+        <div class="guild-header">
+          <h2 class="guild-title">🏰 Mi Gremio</h2>
+          <p class="guild-name" id="guildName">—</p>
+        </div>
+        <div class="guild-slots" id="guildSlots">
+          <div class="guild-slot empty" data-index="0">✚</div>
+          <div class="guild-slot empty" data-index="1">✚</div>
+          <div class="guild-slot empty" data-index="2">✚</div>
+          <div class="guild-slot empty" data-index="3">✚</div>
+          <div class="guild-slot empty" data-index="4">✚</div>
+        </div>
+      </section>
+
+      <button class="cert-btn" id="certBtn" disabled>📜 Tarjeta oficial de reclutamiento</button>
+    </main>
+
+    <footer>
+      <p>Hecho con 🐱 y <a href="https://cataas.com" target="_blank" rel="noopener">CATAAS API</a></p>
+    </footer>
+  </div>
+
+  <div class="modal-overlay" id="certModal">
+    <div class="modal-content" id="certContent">
+      <button class="modal-close" id="certCloseBtn">✕</button>
+      <div id="certInner"></div>
+    </div>
+  </div>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="bgmusic.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="sfxClick" preload="auto">
+    <source src="gato1.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
